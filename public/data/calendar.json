@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-26",
+"updated": "2026-12-09",
 "events": [
 {
 "date": "1996-01-31",
@@ -3518,7 +3518,10 @@
 "date": "2026-12-09",
 "type": "fomc",
 "sep": true,
-"links": {},
+"links": {
+"statement": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+"projections": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+},
 "start": "2026-12-08"
 },
 {
