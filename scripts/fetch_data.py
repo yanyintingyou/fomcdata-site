@@ -116,15 +116,17 @@ def fetch_yahoo_once(symbol, start, host=YAHOO_HOSTS[0]):
         raise ValueError("empty yahoo series")
     rows.sort()
     meta = result.get("meta") or {}
-    end = (meta.get("currentTradingPeriod") or {}).get("regular", {}).get("end")
+    session = (meta.get("currentTradingPeriod") or {}).get("regular") or {}
+    session_start, session_end = session.get("start"), session.get("end")
     market_time = meta.get("regularMarketTime")
-    # drop today's bar while the regular session is still open
+    # bars are stamped at session open; drop the one whose session is still running
     if (
         rows
-        and end
+        and session_start
+        and session_end
         and market_time
-        and rows[-1][0] == datetime.fromtimestamp(end, timezone.utc).date()
-        and market_time < end - 60
+        and rows[-1][0] == datetime.fromtimestamp(session_start, timezone.utc).date()
+        and market_time < session_end - 60
     ):
         rows.pop()
     return rows
