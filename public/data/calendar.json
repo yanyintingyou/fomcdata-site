@@ -3535,7 +3535,7 @@
 {
 "date": "2027-03-17",
 "type": "fomc",
-"sep": false,
+"sep": true,
 "links": {},
 "start": "2027-03-16"
 },
@@ -3549,7 +3549,7 @@
 {
 "date": "2027-06-09",
 "type": "fomc",
-"sep": false,
+"sep": true,
 "links": {},
 "start": "2027-06-08"
 },
@@ -3563,7 +3563,7 @@
 {
 "date": "2027-09-15",
 "type": "fomc",
-"sep": false,
+"sep": true,
 "links": {},
 "start": "2027-09-14"
 },
@@ -3577,7 +3577,7 @@
 {
 "date": "2027-11-17",
 "type": "fomc",
-"sep": false,
+"sep": true,
 "links": {},
 "start": "2027-11-16"
 }
