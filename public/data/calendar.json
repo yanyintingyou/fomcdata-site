@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10",
+"updated": "2026-12-31",
 "events": [
 {
 "date": "1996-01-31",
@@ -3521,9 +3521,17 @@
 "links": {
 "statement": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
 "projections": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
-"press": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm"
+"press": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm",
+"minutes": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
 },
-"start": "2026-12-08"
+"start": "2026-12-08",
+"minutes_date": "2026-12-30"
+},
+{
+"date": "2026-12-30",
+"type": "minutes",
+"meeting": "2026-12-09",
+"url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
 },
 {
 "date": "2027-01-27",
